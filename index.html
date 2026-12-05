@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio | Cauã Bruno</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="main-container">
+
+    <!-- HERO / SOBRE -->
+    <section id="sobre" class="hero-section">
+      <div class="hero-content">
+        <span class="section-tag">ESTUDANTE FRONT-END</span>
+        <h1 class="hero-title">Criando interfaces simples, funcionais e acessíveis.</h1>
+        <p class="hero-description">
+          Olá! Sou Cauã Bruno, estudante de Sistemas de Informação focado nos alicerces fundamentais da internet: <strong>HTML5</strong>, <strong>CSS3</strong> e JavaScript moderno. Busco evoluir através da prática consistente, código limpo e atenção à experiência do usuário.
+        </p>
+        <div class="hero-buttons">
+          <a href="#projetos" class="btn btn-primary">Ver projetos</a>
+          <a href="#contato" class="btn btn-secondary">Entrar em contato</a>
+        </div>
+      </div>
+      <div class="hero-avatar">
+        <img src="https://substackcdn.com/image/fetch/$s_!Uwz2!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F65acfd7b-9f90-444b-b6e8-134e4bb3db6d_1024x1053.webp" alt="Foto de Cauã Bruno">
+      </div>
+    </section>
+
+    <!-- HABILIDADES & FERRAMENTAS -->
+    <section class="skills-section">
+      <span class="section-tag">TECNOLOGIAS &amp; CONHECIMENTOS</span>
+      <div class="skills-list">
+        <span class="skill-item">HTML5 Semântico</span>
+        <span class="skill-item">CSS3 &amp; Responsividade</span>
+        <span class="skill-item">Flexbox &amp; Grid</span>
+        <span class="skill-item">JavaScript Básico</span>
+        <span class="skill-item">Git &amp; GitHub</span>
+      </div>
+    </section>
+
+    <!-- PORTFÓLIO / PROJETOS -->
+    <section id="projetos" class="projects-section">
+      <span class="section-tag section-tag-blue">PORTFÓLIO</span>
+      <h2 class="section-title">Projetos de Prática</h2>
+      <p class="section-subtitle">
+        Páginas e exercícios desenvolvidos com atenção à semântica, organização de estilos e clareza visual.
+      </p>
+
+      <div class="projects-grid">
+        <!-- Card 1 -->
+        <article class="project-card">
+          <h3 class="project-title">Receitas da Vovó</h3>
+          <p class="project-description">
+            Página culinária com foco em listas semânticas ordenadas, dados tabulares e boas práticas de tipografia legível.
+          </p>
+          <div class="project-tags">
+            <span>HTML5</span>
+            <span>CSS Box Model</span>
+          </div>
+          <a href="https://github.com/Sisifohacker" target="_blank" class="project-link">&bull; Código</a>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="project-card">
+          <h3 class="project-title">Tributo Alan Turing</h3>
+          <p class="project-description">
+            Linha do tempo conceitual com layout fluido em Flexbox, hierarquia tipográfica e contrastes acessíveis.
+          </p>
+          <div class="project-tags">
+            <span>CSS Flexbox</span>
+            <span>Acessibilidade</span>
+          </div>
+          <a href="https://github.com/Sisifohacker" target="_blank" class="project-link">&bull; Código</a>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="project-card">
+          <h3 class="project-title">Landing Page Simples</h3>
+          <p class="project-description">
+            Página de captura moderna desenvolvida com CSS Grid responsivo e formulário limpo adaptável a qualquer tela.
+          </p>
+          <div class="project-tags">
+            <span>CSS Grid</span>
+            <span>Mobile-First</span>
+          </div>
+          <a href="https://github.com/Sisifohacker" target="_blank" class="project-link">&bull; Código</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="contact-section">
+      <div class="contact-info">
+        <span class="section-tag section-tag-blue">CONTATO</span>
+        <h2 class="section-title">Vamos conversar?</h2>
+        <p class="contact-text">
+          Seja para tirar dúvidas de código, oportunidades de estágio júnior ou bater um papo sobre tecnologia, mande uma mensagem.
+        </p>
+
+        <ul class="contact-details">
+          <li>E-mail: <strong>cauabruno480@gmail.com</strong></li>
+          <li>WhatsApp: <strong>+55 85 99108-6575</strong></li>
+          <li>Localização: <strong>Fortaleza, CE</strong></li>
+        </ul>
+
+        <div class="social-links">
+          <a href="https://github.com/Sisifohacker" target="_blank">GitHub</a>
+          <span class="dot">&bull;</span>
+          <a href="https://www.linkedin.com/in/cau%C3%A3-bruno-9aa534383/" target="_blank">LinkedIn</a>
+          <span class="dot">&bull;</span>
+          <a href="https://www.instagram.com/cellbit_ty/" target="_blank">Instagram</a>
+        </div>
+      </div>
+
+      <div class="contact-form-card">
+        <form class="contact-form" action="#" method="POST">
+          <div class="form-group">
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+          </div>
+
+          <div class="form-group">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+          </div>
+
+          <div class="form-group">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" rows="4" placeholder="Como posso ajudar?" required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block">Enviar mensagem</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+</body>
+</html>
